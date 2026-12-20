@@ -125,7 +125,7 @@ tests/                   pytest suite
 * **Kinematics only.** There are no masses, torques, actuator limits or feedback control. The arm
   follows the planned joint trajectory exactly, so there is no tracking error to report. Dynamics
   (recursive Newton-Euler) and computed-torque/adaptive control are the subject of a follow-up project,
-  *robot-arm-dynamics-control*.
+  [robot-arm-dynamics-control](https://github.com/FerasTamer/robot-arm-dynamics-control).
 * Joint limits are not modelled. The path only needs θ2 ∈ [0.77, 1.18] rad and θ3 ∈ [−1.96, −1.78] rad, but
   nothing would stop a different path from asking for impossible angles.
 * Joint acceleration and jerk are finite differences of the analytic joint velocity, so they are
